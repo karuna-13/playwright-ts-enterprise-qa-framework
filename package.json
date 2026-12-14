@@ -1,0 +1,25 @@
+{
+  "name": "playwright-ts-enterprise-qa-framework",
+  "version": "1.0.0",
+  "description": "Risk-based Playwright + TypeScript UI, REST API, and WCAG Accessibility automation framework with GitHub Actions CI/CD",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:api": "playwright test tests/api",
+    "test:a11y": "playwright test tests/accessibility",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.16.0",
+    "typescript": "^5.7.2"
+  }
+}
