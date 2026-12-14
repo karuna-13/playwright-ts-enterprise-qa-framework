@@ -1,6 +1,6 @@
 import { APIRequestContext, APIResponse } from '@playwright/test';
 
-export interface BookingPayload {
+export type BookingPayload {
   firstname: string;
   lastname: string;
   totalprice: number;
